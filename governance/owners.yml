@@ -4,7 +4,7 @@ environments:
       - governance-admin
   dev:
     owners:
-      - morpheus04
+      - ademola.adefajo
   test:
     owners:
       - test-owner
