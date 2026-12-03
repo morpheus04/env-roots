@@ -1,7 +1,7 @@
 environments:
   governance:
     owners:
-      - governance-admin
+      - morpheus04
   dev:
     owners:
       - morpheus04
