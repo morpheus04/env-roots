@@ -10,4 +10,4 @@ environments:
       - test-owner
   prod:
     owners:
-      - prod-owner
+      - morpheus04
