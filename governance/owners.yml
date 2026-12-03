@@ -7,7 +7,7 @@ environments:
       - morpheus04
   test:
     owners:
-      - test-owner
+      - morpheus04
   prod:
     owners:
       - morpheus04
