@@ -20,8 +20,8 @@ terraform {
 }
 
 provider "aws" {
-  region  = var.region
-  profile = "qa-labs"
+  region = var.region
+  #profile = "qa-labs"
 
   ## QA Lab specific:
   ignore_tags {
