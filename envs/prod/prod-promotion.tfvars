@@ -1,10 +1,10 @@
 # --- Declarative intent (human-facing) ---
 promotion_environment = "prod"
 promotion_approved_by = "Change Advisory Board"
-promotion_reason      = "Compute update"
+promotion_reason = "Compute update"
 
 # --- Executable intent (machine-enforced) ---
 approved_refs = {
-  network = "v1.0.2"
-  compute = "v1.0.0"
+  network  = "v1.0.2"
+  compute = "v1.0.1"
 }
