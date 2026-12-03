@@ -13,7 +13,7 @@ module "compute" {
 # Environment deployment validation test
 
 module "network" {
-  source               = "git::https://github.com/morpheus04/terraform-aws-module-network.git?ref=v1.0.2"
+  source               = "git::https://github.com/morpheus04/terraform-aws-module-network.git?ref=v1.0.3"
   prefix               = local.prefix
   base_tags            = local.base_tags
   region               = var.region
